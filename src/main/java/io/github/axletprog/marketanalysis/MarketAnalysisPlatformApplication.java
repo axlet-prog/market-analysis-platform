@@ -1,4 +1,4 @@
-package com.example.axletprog.market_analysis_platform;
+package io.github.axletprog.marketanalysis;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

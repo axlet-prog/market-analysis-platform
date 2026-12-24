@@ -1,4 +1,4 @@
-package com.example.axletprog.market_analysis_platform;
+package io.github.axletprog.marketanalysis;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
